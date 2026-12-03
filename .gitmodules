@@ -1,3 +1,4 @@
 [submodule "scripts/bash_utils"]
 	path = scripts/bash_utils
 	url = ../sfg_bash_utils.git
+	branch = main
