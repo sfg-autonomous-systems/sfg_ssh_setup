@@ -7,6 +7,10 @@
     {
       "name": "Tsunamie1337",
       "authorized_for": "sfg-workbench"
+    },
+    {
+      "name": "JakobHaeringer",
+      "authorized_for": "sfg-workbench"
     }
   ]
 }
